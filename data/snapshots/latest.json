@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:47:48Z",
+  "generated_at": "2026-12-06T16:00:12Z",
   "gameweek": {
     "current": 14,
     "next_deadline": "2026-12-12T13:30:00Z",
@@ -10,8 +10,8 @@
     "entry_id": 677035,
     "team_name": "theRedFreakingDevils",
     "manager_name": "Sudin Acharya",
-    "overall_rank": 9168316,
-    "total_points": 597,
+    "overall_rank": 9008056,
+    "total_points": 606,
     "bank": 2.6,
     "team_value": 100.1,
     "free_transfers_available": 2
@@ -272,16 +272,16 @@
       "status": "available",
       "news": "",
       "chance_of_playing_next_round": null,
-      "total_points_season": 60,
+      "total_points_season": 69,
       "recent_gw_points": [
         9,
         2,
         6,
         1,
-        1
+        10
       ],
-      "trend": 1.46,
-      "consistency": 0.27,
+      "trend": 3.54,
+      "consistency": 0.24,
       "defcon_hit_rate": 0.0,
       "fixture_difficulty_next_3": [
         {
@@ -303,7 +303,7 @@
           "difficulty": 2
         }
       ],
-      "quality_score": 39.3
+      "quality_score": 52.0
     },
     {
       "player_id": 124,
@@ -846,11 +846,11 @@
             "position": "MID"
           },
           "cost_delta": 1.0,
-          "projected_point_gain": 13.0,
-          "net_projected_gain": 13.0,
-          "quality_score": 51.0,
+          "projected_point_gain": 13.7,
+          "net_projected_gain": 13.7,
+          "quality_score": 53.4,
           "rationale": [
-            "McGinn's recent trend (0.8) trails Barnes's (5.4).",
+            "McGinn's recent trend (0.8) trails Barnes's (5.6).",
             "Barnes's next fixtures: difficulty 2, 4, 4.",
             "No hit required."
           ]
@@ -875,66 +875,6 @@
     },
     {
       "id": "gw14-002",
-      "player_out": {
-        "player_id": 236,
-        "web_name": "Dewsbury-Hall",
-        "position": "MID"
-      },
-      "hit_cost": 0,
-      "free_transfers_available_at_suggestion": 2,
-      "options": [
-        {
-          "player_in": {
-            "player_id": 211,
-            "web_name": "Yeremy",
-            "position": "MID"
-          },
-          "cost_delta": -1.1,
-          "projected_point_gain": 12.0,
-          "net_projected_gain": 12.0,
-          "quality_score": 53.0,
-          "rationale": [
-            "Dewsbury-Hall's recent trend (1.5) trails Yeremy's (5.8).",
-            "Yeremy's next fixtures: difficulty 3, 3, 4.",
-            "No hit required."
-          ]
-        },
-        {
-          "player_in": {
-            "player_id": 453,
-            "web_name": "Barnes",
-            "position": "MID"
-          },
-          "cost_delta": -0.2,
-          "projected_point_gain": 10.8,
-          "net_projected_gain": 10.8,
-          "quality_score": 51.0,
-          "rationale": [
-            "Dewsbury-Hall's recent trend (1.5) trails Barnes's (5.4).",
-            "Barnes's next fixtures: difficulty 2, 4, 4.",
-            "No hit required."
-          ]
-        },
-        {
-          "player_in": {
-            "player_id": 95,
-            "web_name": "O.Dango",
-            "position": "MID"
-          },
-          "cost_delta": -0.4,
-          "projected_point_gain": 10.1,
-          "net_projected_gain": 10.1,
-          "quality_score": 55.3,
-          "rationale": [
-            "Dewsbury-Hall's recent trend (1.5) trails O.Dango's (4.7).",
-            "O.Dango's next fixtures: difficulty 3, 3, 2.",
-            "No hit required."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "gw14-003",
       "player_out": {
         "player_id": 124,
         "web_name": "Gro\u00df",
@@ -966,11 +906,11 @@
             "position": "MID"
           },
           "cost_delta": 0.3,
-          "projected_point_gain": 8.5,
-          "net_projected_gain": 8.5,
-          "quality_score": 51.0,
+          "projected_point_gain": 9.1,
+          "net_projected_gain": 9.1,
+          "quality_score": 53.4,
           "rationale": [
-            "Gro\u00df's recent trend (2.2) trails Barnes's (5.4).",
+            "Gro\u00df's recent trend (2.2) trails Barnes's (5.6).",
             "Barnes's next fixtures: difficulty 2, 4, 4.",
             "No hit required."
           ]
@@ -994,7 +934,7 @@
       ]
     },
     {
-      "id": "gw14-004",
+      "id": "gw14-003",
       "player_out": {
         "player_id": 1,
         "web_name": "Raya",
@@ -1003,6 +943,22 @@
       "hit_cost": 0,
       "free_transfers_available_at_suggestion": 2,
       "options": [
+        {
+          "player_in": {
+            "player_id": 529,
+            "web_name": "Roefs",
+            "position": "GK"
+          },
+          "cost_delta": -1.3,
+          "projected_point_gain": 7.6,
+          "net_projected_gain": 7.6,
+          "quality_score": 51.7,
+          "rationale": [
+            "Raya's recent trend (1.4) trails Roefs's (3.8).",
+            "Roefs's next fixtures: difficulty 3, 2, 3.",
+            "No hit required."
+          ]
+        },
         {
           "player_in": {
             "player_id": 82,
@@ -1034,20 +990,64 @@
             "Kinsky's next fixtures: difficulty 2, 4, 3.",
             "No hit required."
           ]
+        }
+      ]
+    },
+    {
+      "id": "gw14-004",
+      "player_out": {
+        "player_id": 112,
+        "web_name": "Van Hecke",
+        "position": "DEF"
+      },
+      "hit_cost": 0,
+      "free_transfers_available_at_suggestion": 2,
+      "options": [
+        {
+          "player_in": {
+            "player_id": 534,
+            "web_name": "Hume",
+            "position": "DEF"
+          },
+          "cost_delta": -1.1,
+          "projected_point_gain": 6.8,
+          "net_projected_gain": 6.8,
+          "quality_score": 57.7,
+          "rationale": [
+            "Van Hecke's recent trend (2.5) trails Hume's (4.5).",
+            "Hume's next fixtures: difficulty 3, 2, 3.",
+            "No hit required."
+          ]
         },
         {
           "player_in": {
-            "player_id": 529,
-            "web_name": "Roefs",
-            "position": "GK"
+            "player_id": 533,
+            "web_name": "Mukiele",
+            "position": "DEF"
           },
-          "cost_delta": -1.3,
-          "projected_point_gain": 4.0,
-          "net_projected_gain": 4.0,
-          "quality_score": 43.6,
+          "cost_delta": 0.1,
+          "projected_point_gain": 4.6,
+          "net_projected_gain": 4.6,
+          "quality_score": 62.6,
           "rationale": [
-            "Raya's recent trend (1.4) trails Roefs's (2.6).",
-            "Roefs's next fixtures: difficulty 3, 2, 3.",
+            "Van Hecke's recent trend (2.5) trails Mukiele's (3.8).",
+            "Mukiele's next fixtures: difficulty 3, 2, 3.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 60,
+            "web_name": "Hill",
+            "position": "DEF"
+          },
+          "cost_delta": 0.6,
+          "projected_point_gain": 4.5,
+          "net_projected_gain": 4.5,
+          "quality_score": 53.6,
+          "rationale": [
+            "Van Hecke's recent trend (2.5) trails Hill's (4.2).",
+            "Hill's next fixtures: difficulty 5, 2, 3.",
             "No hit required."
           ]
         }
@@ -1056,42 +1056,58 @@
     {
       "id": "gw14-005",
       "player_out": {
-        "player_id": 552,
-        "web_name": "Brobbey",
-        "position": "FWD"
+        "player_id": 31,
+        "web_name": "Konsa",
+        "position": "DEF"
       },
       "hit_cost": 0,
       "free_transfers_available_at_suggestion": 2,
       "options": [
         {
           "player_in": {
-            "player_id": 346,
-            "web_name": "Calvert-Lewin",
-            "position": "FWD"
+            "player_id": 534,
+            "web_name": "Hume",
+            "position": "DEF"
           },
-          "cost_delta": 0.6,
-          "projected_point_gain": 5.5,
-          "net_projected_gain": 5.5,
-          "quality_score": 62.7,
+          "cost_delta": -0.6,
+          "projected_point_gain": 6.0,
+          "net_projected_gain": 6.0,
+          "quality_score": 57.7,
           "rationale": [
-            "Brobbey's recent trend (4.1) trails Calvert-Lewin's (6.1).",
-            "Calvert-Lewin's next fixtures: difficulty 4, 2, 3.",
+            "Konsa's recent trend (2.6) trails Hume's (4.5).",
+            "Hume's next fixtures: difficulty 3, 2, 3.",
             "No hit required."
           ]
         },
         {
           "player_in": {
-            "player_id": 271,
-            "web_name": "Muniz",
-            "position": "FWD"
+            "player_id": 533,
+            "web_name": "Mukiele",
+            "position": "DEF"
           },
-          "cost_delta": -0.3,
-          "projected_point_gain": 1.2,
-          "net_projected_gain": 1.2,
-          "quality_score": 49.1,
+          "cost_delta": 0.6,
+          "projected_point_gain": 3.7,
+          "net_projected_gain": 3.7,
+          "quality_score": 62.6,
           "rationale": [
-            "Brobbey's recent trend (4.1) trails Muniz's (5.0).",
-            "Muniz's next fixtures: difficulty 3, 3, 4.",
+            "Konsa's recent trend (2.6) trails Mukiele's (3.8).",
+            "Mukiele's next fixtures: difficulty 3, 2, 3.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 60,
+            "web_name": "Hill",
+            "position": "DEF"
+          },
+          "cost_delta": 1.1,
+          "projected_point_gain": 3.6,
+          "net_projected_gain": 3.6,
+          "quality_score": 53.6,
+          "rationale": [
+            "Konsa's recent trend (2.6) trails Hill's (4.2).",
+            "Hill's next fixtures: difficulty 5, 2, 3.",
             "No hit required."
           ]
         }
