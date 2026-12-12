@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T21:10:42Z",
+  "generated_at": "2026-12-12T22:48:21Z",
   "gameweek": {
     "current": 15,
     "next_deadline": "2026-12-19T11:00:00Z",
@@ -10,7 +10,7 @@
     "entry_id": 677035,
     "team_name": "theRedFreakingDevils",
     "manager_name": "Sudin Acharya",
-    "overall_rank": 9205489,
+    "overall_rank": 9205485,
     "total_points": 629,
     "bank": 2.6,
     "team_value": 100.3,
@@ -812,7 +812,7 @@
       },
       {
         "event": 15,
-        "points": 0,
+        "points": 15,
         "overall_rank": 9094043
       }
     ]
