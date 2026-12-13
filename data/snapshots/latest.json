@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T20:30:58Z",
+  "generated_at": "2026-12-13T22:23:29Z",
   "gameweek": {
     "current": 15,
     "next_deadline": "2026-12-19T11:00:00Z",
@@ -10,7 +10,7 @@
     "entry_id": 677035,
     "team_name": "theRedFreakingDevils",
     "manager_name": "Sudin Acharya",
-    "overall_rank": 9077501,
+    "overall_rank": 9100492,
     "total_points": 653,
     "bank": 2.6,
     "team_value": 100.3,
@@ -812,8 +812,8 @@
       },
       {
         "event": 15,
-        "points": 15,
-        "overall_rank": 9094043
+        "points": 39,
+        "overall_rank": 9205487
       }
     ]
   },
@@ -927,11 +927,11 @@
             "position": "MID"
           },
           "cost_delta": 0.1,
-          "projected_point_gain": 8.6,
-          "net_projected_gain": 8.6,
-          "quality_score": 45.7,
+          "projected_point_gain": 9.2,
+          "net_projected_gain": 9.2,
+          "quality_score": 48.5,
           "rationale": [
-            "McGinn's recent trend (2.2) trails Yeremy's (5.1).",
+            "McGinn's recent trend (2.2) trails Yeremy's (5.3).",
             "Yeremy's next fixtures: difficulty 3, 4, 3.",
             "No hit required."
           ]
@@ -1047,11 +1047,11 @@
             "position": "MID"
           },
           "cost_delta": 0.5,
-          "projected_point_gain": 5.1,
-          "net_projected_gain": 5.1,
-          "quality_score": 45.7,
+          "projected_point_gain": 5.7,
+          "net_projected_gain": 5.7,
+          "quality_score": 48.5,
           "rationale": [
-            "Rudoni's recent trend (3.5) trails Yeremy's (5.1).",
+            "Rudoni's recent trend (3.5) trails Yeremy's (5.3).",
             "Yeremy's next fixtures: difficulty 3, 4, 3.",
             "No hit required."
           ]
