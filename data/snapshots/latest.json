@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T13:41:52Z",
+  "generated_at": "2026-12-22T13:04:58Z",
   "gameweek": {
     "current": 16,
     "next_deadline": "2026-12-26T11:00:00Z",
-    "is_current_gw_finished": false
+    "is_current_gw_finished": true
   },
   "manager": {
     "entry_id": 677035,
     "team_name": "theRedFreakingDevils",
     "manager_name": "Sudin Acharya",
-    "overall_rank": 8827834,
-    "total_points": 721,
+    "overall_rank": 8907372,
+    "total_points": 723,
     "bank": 2.6,
     "team_value": 100.4,
     "free_transfers_available": 5
@@ -63,7 +63,7 @@
           "difficulty": 2
         }
       ],
-      "quality_score": 47.4
+      "quality_score": 46.8
     },
     {
       "player_id": 115,
@@ -111,7 +111,7 @@
           "difficulty": 2
         }
       ],
-      "quality_score": 56.7
+      "quality_score": 56.4
     },
     {
       "player_id": 112,
@@ -159,7 +159,7 @@
           "difficulty": 5
         }
       ],
-      "quality_score": 19.2
+      "quality_score": 18.6
     },
     {
       "player_id": 31,
@@ -207,7 +207,7 @@
           "difficulty": 2
         }
       ],
-      "quality_score": 32.4
+      "quality_score": 31.7
     },
     {
       "player_id": 87,
@@ -255,7 +255,7 @@
           "difficulty": 2
         }
       ],
-      "quality_score": 49.9
+      "quality_score": 49.4
     },
     {
       "player_id": 236,
@@ -303,7 +303,7 @@
           "difficulty": 4
         }
       ],
-      "quality_score": 29.7
+      "quality_score": 29.2
     },
     {
       "player_id": 124,
@@ -351,7 +351,7 @@
           "difficulty": 2
         }
       ],
-      "quality_score": 52.5
+      "quality_score": 52.1
     },
     {
       "player_id": 366,
@@ -399,7 +399,7 @@
           "difficulty": 2
         }
       ],
-      "quality_score": 35.9
+      "quality_score": 35.4
     },
     {
       "player_id": 183,
@@ -447,7 +447,7 @@
           "difficulty": 4
         }
       ],
-      "quality_score": 38.4
+      "quality_score": 37.9
     },
     {
       "player_id": 45,
@@ -464,15 +464,15 @@
       "status": "available",
       "news": "",
       "chance_of_playing_next_round": null,
-      "total_points_season": 56,
+      "total_points_season": 58,
       "recent_gw_points": [
         1,
         2,
         2,
         6,
-        0
+        2
       ],
-      "trend": 2.21,
+      "trend": 1.82,
       "consistency": 0.24,
       "defcon_hit_rate": 0.0,
       "fixture_difficulty_next_3": [
@@ -495,7 +495,7 @@
           "difficulty": 3
         }
       ],
-      "quality_score": 27.7
+      "quality_score": 25.7
     },
     {
       "player_id": 411,
@@ -543,7 +543,7 @@
           "difficulty": 3
         }
       ],
-      "quality_score": 55.1
+      "quality_score": 54.9
     },
     {
       "player_id": 109,
@@ -554,9 +554,9 @@
       "squad_role": "bench",
       "is_captain": false,
       "is_vice_captain": false,
-      "now_cost": 4.9,
+      "now_cost": 5.0,
       "bought_price": 4.6,
-      "sell_price": 4.7,
+      "sell_price": 4.8,
       "status": "available",
       "news": "",
       "chance_of_playing_next_round": null,
@@ -591,7 +591,7 @@
           "difficulty": 2
         }
       ],
-      "quality_score": 57.5
+      "quality_score": 57.2
     },
     {
       "player_id": 388,
@@ -639,7 +639,7 @@
           "difficulty": 3
         }
       ],
-      "quality_score": 35.3
+      "quality_score": 34.7
     },
     {
       "player_id": 165,
@@ -653,19 +653,19 @@
       "now_cost": 7.5,
       "bought_price": 7.8,
       "sell_price": 7.5,
-      "status": "doubtful",
-      "news": "Thigh injury - 75% chance of playing",
-      "chance_of_playing_next_round": 75,
-      "total_points_season": 47,
+      "status": "available",
+      "news": "",
+      "chance_of_playing_next_round": 100,
+      "total_points_season": 48,
       "recent_gw_points": [
         0,
         0,
         0,
         0,
-        0
+        1
       ],
-      "trend": 6.17,
-      "consistency": 0.18,
+      "trend": 4.49,
+      "consistency": 0.17,
       "defcon_hit_rate": 0.0,
       "fixture_difficulty_next_3": [
         {
@@ -687,7 +687,7 @@
           "difficulty": 3
         }
       ],
-      "quality_score": 54.7
+      "quality_score": 43.5
     },
     {
       "player_id": 552,
@@ -735,7 +735,7 @@
           "difficulty": 3
         }
       ],
-      "quality_score": 18.7
+      "quality_score": 18.0
     }
   ],
   "points_trend": {
@@ -817,14 +817,74 @@
       },
       {
         "event": 16,
-        "points": 66,
-        "overall_rank": 8830326
+        "points": 68,
+        "overall_rank": 8907378
       }
     ]
   },
   "suggestions": [
     {
       "id": "gw16-001",
+      "player_out": {
+        "player_id": 45,
+        "web_name": "McGinn",
+        "position": "MID"
+      },
+      "hit_cost": 0,
+      "free_transfers_available_at_suggestion": 5,
+      "options": [
+        {
+          "player_in": {
+            "player_id": 453,
+            "web_name": "Barnes",
+            "position": "MID"
+          },
+          "cost_delta": 1.2,
+          "projected_point_gain": 14.6,
+          "net_projected_gain": 14.6,
+          "quality_score": 52.2,
+          "rationale": [
+            "McGinn's recent trend (1.8) trails Barnes's (6.9).",
+            "Barnes's next fixtures: difficulty 4, 2, 4.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 52,
+            "web_name": "Alysson",
+            "position": "MID"
+          },
+          "cost_delta": -0.3,
+          "projected_point_gain": 13.0,
+          "net_projected_gain": 13.0,
+          "quality_score": 47.3,
+          "rationale": [
+            "McGinn's recent trend (1.8) trails Alysson's (6.4).",
+            "Alysson's next fixtures: difficulty 3, 4, 3.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 647,
+            "web_name": "Osorio",
+            "position": "MID"
+          },
+          "cost_delta": 0.1,
+          "projected_point_gain": 12.3,
+          "net_projected_gain": 12.3,
+          "quality_score": 44.8,
+          "rationale": [
+            "McGinn's recent trend (1.8) trails Osorio's (6.5).",
+            "Osorio's next fixtures: difficulty 4, 3, 4.",
+            "No hit required."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gw16-002",
       "player_out": {
         "player_id": 31,
         "web_name": "Konsa",
@@ -842,7 +902,7 @@
           "cost_delta": -0.5,
           "projected_point_gain": 13.9,
           "net_projected_gain": 13.9,
-          "quality_score": 49.4,
+          "quality_score": 49.1,
           "rationale": [
             "Konsa's recent trend (0.5) trails Hume's (5.2).",
             "Hume's next fixtures: difficulty 3, 3, 3.",
@@ -858,7 +918,7 @@
           "cost_delta": -0.1,
           "projected_point_gain": 13.4,
           "net_projected_gain": 13.4,
-          "quality_score": 47.8,
+          "quality_score": 47.5,
           "rationale": [
             "Konsa's recent trend (0.5) trails Gudmundsson's (5.1).",
             "Gudmundsson's next fixtures: difficulty 3, 3, 3.",
@@ -874,70 +934,10 @@
           "cost_delta": 0.7,
           "projected_point_gain": 11.2,
           "net_projected_gain": 11.2,
-          "quality_score": 57.2,
+          "quality_score": 56.8,
           "rationale": [
             "Konsa's recent trend (0.5) trails Silva's (4.1).",
             "Silva's next fixtures: difficulty 3, 2, 3.",
-            "No hit required."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "gw16-002",
-      "player_out": {
-        "player_id": 45,
-        "web_name": "McGinn",
-        "position": "MID"
-      },
-      "hit_cost": 0,
-      "free_transfers_available_at_suggestion": 5,
-      "options": [
-        {
-          "player_in": {
-            "player_id": 453,
-            "web_name": "Barnes",
-            "position": "MID"
-          },
-          "cost_delta": 1.2,
-          "projected_point_gain": 13.5,
-          "net_projected_gain": 13.5,
-          "quality_score": 52.3,
-          "rationale": [
-            "McGinn's recent trend (2.2) trails Barnes's (6.9).",
-            "Barnes's next fixtures: difficulty 4, 2, 4.",
-            "No hit required."
-          ]
-        },
-        {
-          "player_in": {
-            "player_id": 156,
-            "web_name": "Neto",
-            "position": "MID"
-          },
-          "cost_delta": 1.3,
-          "projected_point_gain": 11.6,
-          "net_projected_gain": 11.6,
-          "quality_score": 59.0,
-          "rationale": [
-            "McGinn's recent trend (2.2) trails Neto's (5.4).",
-            "Neto's next fixtures: difficulty 2, 2, 3.",
-            "No hit required."
-          ]
-        },
-        {
-          "player_in": {
-            "player_id": 647,
-            "web_name": "Osorio",
-            "position": "MID"
-          },
-          "cost_delta": 0.1,
-          "projected_point_gain": 11.1,
-          "net_projected_gain": 11.1,
-          "quality_score": 45.0,
-          "rationale": [
-            "McGinn's recent trend (2.2) trails Osorio's (6.5).",
-            "Osorio's next fixtures: difficulty 4, 3, 4.",
             "No hit required."
           ]
         }
@@ -962,7 +962,7 @@
           "cost_delta": -0.1,
           "projected_point_gain": 13.1,
           "net_projected_gain": 13.1,
-          "quality_score": 52.3,
+          "quality_score": 52.2,
           "rationale": [
             "Dewsbury-Hall's recent trend (2.3) trails Barnes's (6.9).",
             "Barnes's next fixtures: difficulty 4, 2, 4.",
@@ -971,17 +971,17 @@
         },
         {
           "player_in": {
-            "player_id": 156,
-            "web_name": "Neto",
+            "player_id": 52,
+            "web_name": "Alysson",
             "position": "MID"
           },
-          "cost_delta": 0.0,
-          "projected_point_gain": 11.2,
-          "net_projected_gain": 11.2,
-          "quality_score": 59.0,
+          "cost_delta": -1.6,
+          "projected_point_gain": 11.6,
+          "net_projected_gain": 11.6,
+          "quality_score": 47.3,
           "rationale": [
-            "Dewsbury-Hall's recent trend (2.3) trails Neto's (5.4).",
-            "Neto's next fixtures: difficulty 2, 2, 3.",
+            "Dewsbury-Hall's recent trend (2.3) trails Alysson's (6.4).",
+            "Alysson's next fixtures: difficulty 3, 4, 3.",
             "No hit required."
           ]
         },
@@ -994,7 +994,7 @@
           "cost_delta": -1.2,
           "projected_point_gain": 10.8,
           "net_projected_gain": 10.8,
-          "quality_score": 45.0,
+          "quality_score": 44.8,
           "rationale": [
             "Dewsbury-Hall's recent trend (2.3) trails Osorio's (6.5).",
             "Osorio's next fixtures: difficulty 4, 3, 4.",
@@ -1022,7 +1022,7 @@
           "cost_delta": 0.8,
           "projected_point_gain": 13.0,
           "net_projected_gain": 13.0,
-          "quality_score": 43.3,
+          "quality_score": 43.1,
           "rationale": [
             "Brobbey's recent trend (1.3) trails Mateta's (6.3).",
             "Mateta's next fixtures: difficulty 4, 3, 4.",
@@ -1038,7 +1038,7 @@
           "cost_delta": 0.9,
           "projected_point_gain": 11.1,
           "net_projected_gain": 11.1,
-          "quality_score": 46.7,
+          "quality_score": 46.4,
           "rationale": [
             "Brobbey's recent trend (1.3) trails Calvert-Lewin's (5.0).",
             "Calvert-Lewin's next fixtures: difficulty 3, 3, 3.",
@@ -1047,17 +1047,17 @@
         },
         {
           "player_in": {
-            "player_id": 166,
-            "web_name": "N.Jackson",
+            "player_id": 167,
+            "web_name": "Delap",
             "position": "FWD"
           },
-          "cost_delta": 1.5,
-          "projected_point_gain": 11.1,
-          "net_projected_gain": 11.1,
-          "quality_score": 40.3,
+          "cost_delta": -0.3,
+          "projected_point_gain": 9.9,
+          "net_projected_gain": 9.9,
+          "quality_score": 43.8,
           "rationale": [
-            "Brobbey's recent trend (1.3) trails N.Jackson's (5.3).",
-            "N.Jackson's next fixtures: difficulty 3, 4, 3.",
+            "Brobbey's recent trend (1.3) trails Delap's (4.4).",
+            "Delap's next fixtures: difficulty 3, 3, 2.",
             "No hit required."
           ]
         }
@@ -1082,7 +1082,7 @@
           "cost_delta": -1.0,
           "projected_point_gain": 11.6,
           "net_projected_gain": 11.6,
-          "quality_score": 49.4,
+          "quality_score": 49.1,
           "rationale": [
             "Van Hecke's recent trend (1.6) trails Hume's (5.2).",
             "Hume's next fixtures: difficulty 3, 3, 3.",
@@ -1098,7 +1098,7 @@
           "cost_delta": -0.6,
           "projected_point_gain": 11.1,
           "net_projected_gain": 11.1,
-          "quality_score": 47.8,
+          "quality_score": 47.5,
           "rationale": [
             "Van Hecke's recent trend (1.6) trails Gudmundsson's (5.1).",
             "Gudmundsson's next fixtures: difficulty 3, 3, 3.",
@@ -1114,7 +1114,7 @@
           "cost_delta": 0.2,
           "projected_point_gain": 8.9,
           "net_projected_gain": 8.9,
-          "quality_score": 57.2,
+          "quality_score": 56.8,
           "rationale": [
             "Van Hecke's recent trend (1.6) trails Silva's (4.1).",
             "Silva's next fixtures: difficulty 3, 2, 3.",
