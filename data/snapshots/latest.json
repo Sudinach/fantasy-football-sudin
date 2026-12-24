@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T12:48:37Z",
+  "generated_at": "2026-12-24T12:53:37Z",
   "gameweek": {
     "current": 16,
     "next_deadline": "2026-12-26T11:00:00Z",
@@ -10,7 +10,7 @@
     "entry_id": 677035,
     "team_name": "theRedFreakingDevils",
     "manager_name": "Sudin Acharya",
-    "overall_rank": 8907322,
+    "overall_rank": 8907308,
     "total_points": 723,
     "bank": 2.6,
     "team_value": 100.4,
@@ -413,9 +413,9 @@
       "now_cost": 5.1,
       "bought_price": 4.9,
       "sell_price": 5.0,
-      "status": "available",
-      "news": "",
-      "chance_of_playing_next_round": 100,
+      "status": "doubtful",
+      "news": "Shoulder injury - 75% chance of playing",
+      "chance_of_playing_next_round": 75,
       "total_points_season": 73,
       "recent_gw_points": [
         2,
@@ -701,9 +701,9 @@
       "now_cost": 5.6,
       "bought_price": 5.7,
       "sell_price": 5.6,
-      "status": "doubtful",
-      "news": "Hamstring injury - 75% chance of playing",
-      "chance_of_playing_next_round": 75,
+      "status": "injured",
+      "news": "Unspecified injury - Unknown return date",
+      "chance_of_playing_next_round": 0,
       "total_points_season": 33,
       "recent_gw_points": [
         0,
@@ -1006,66 +1006,6 @@
     {
       "id": "gw16-004",
       "player_out": {
-        "player_id": 552,
-        "web_name": "Brobbey",
-        "position": "FWD"
-      },
-      "hit_cost": 0,
-      "free_transfers_available_at_suggestion": 5,
-      "options": [
-        {
-          "player_in": {
-            "player_id": 223,
-            "web_name": "Mateta",
-            "position": "FWD"
-          },
-          "cost_delta": 0.8,
-          "projected_point_gain": 13.0,
-          "net_projected_gain": 13.0,
-          "quality_score": 43.1,
-          "rationale": [
-            "Brobbey's recent trend (1.3) trails Mateta's (6.3).",
-            "Mateta's next fixtures: difficulty 4, 3, 4.",
-            "No hit required."
-          ]
-        },
-        {
-          "player_in": {
-            "player_id": 346,
-            "web_name": "Calvert-Lewin",
-            "position": "FWD"
-          },
-          "cost_delta": 0.9,
-          "projected_point_gain": 11.1,
-          "net_projected_gain": 11.1,
-          "quality_score": 46.4,
-          "rationale": [
-            "Brobbey's recent trend (1.3) trails Calvert-Lewin's (5.0).",
-            "Calvert-Lewin's next fixtures: difficulty 3, 3, 3.",
-            "No hit required."
-          ]
-        },
-        {
-          "player_in": {
-            "player_id": 167,
-            "web_name": "Delap",
-            "position": "FWD"
-          },
-          "cost_delta": -0.3,
-          "projected_point_gain": 9.9,
-          "net_projected_gain": 9.9,
-          "quality_score": 43.8,
-          "rationale": [
-            "Brobbey's recent trend (1.3) trails Delap's (4.4).",
-            "Delap's next fixtures: difficulty 3, 3, 2.",
-            "No hit required."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "gw16-005",
-      "player_out": {
         "player_id": 112,
         "web_name": "Van Hecke",
         "position": "DEF"
@@ -1118,6 +1058,66 @@
           "rationale": [
             "Van Hecke's recent trend (1.6) trails Silva's (4.1).",
             "Silva's next fixtures: difficulty 3, 2, 3.",
+            "No hit required."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gw16-005",
+      "player_out": {
+        "player_id": 552,
+        "web_name": "Brobbey",
+        "position": "FWD"
+      },
+      "hit_cost": 0,
+      "free_transfers_available_at_suggestion": 5,
+      "options": [
+        {
+          "player_in": {
+            "player_id": 346,
+            "web_name": "Calvert-Lewin",
+            "position": "FWD"
+          },
+          "cost_delta": 0.9,
+          "projected_point_gain": 11.1,
+          "net_projected_gain": 11.1,
+          "quality_score": 46.4,
+          "rationale": [
+            "Brobbey's recent trend (1.3) trails Calvert-Lewin's (5.0).",
+            "Calvert-Lewin's next fixtures: difficulty 3, 3, 3.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 167,
+            "web_name": "Delap",
+            "position": "FWD"
+          },
+          "cost_delta": -0.3,
+          "projected_point_gain": 9.9,
+          "net_projected_gain": 9.9,
+          "quality_score": 43.8,
+          "rationale": [
+            "Brobbey's recent trend (1.3) trails Delap's (4.4).",
+            "Delap's next fixtures: difficulty 3, 3, 2.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 166,
+            "web_name": "N.Jackson",
+            "position": "FWD"
+          },
+          "cost_delta": 1.4,
+          "projected_point_gain": 9.5,
+          "net_projected_gain": 9.5,
+          "quality_score": 37.2,
+          "rationale": [
+            "Brobbey's recent trend (1.3) trails N.Jackson's (4.7).",
+            "N.Jackson's next fixtures: difficulty 3, 4, 3.",
             "No hit required."
           ]
         }
