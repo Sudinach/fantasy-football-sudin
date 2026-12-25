@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T12:53:37Z",
+  "generated_at": "2026-12-25T12:45:39Z",
   "gameweek": {
     "current": 16,
     "next_deadline": "2026-12-26T11:00:00Z",
@@ -10,7 +10,7 @@
     "entry_id": 677035,
     "team_name": "theRedFreakingDevils",
     "manager_name": "Sudin Acharya",
-    "overall_rank": 8907308,
+    "overall_rank": 8907288,
     "total_points": 723,
     "bank": 2.6,
     "team_value": 100.4,
@@ -170,9 +170,9 @@
       "squad_role": "starting",
       "is_captain": false,
       "is_vice_captain": false,
-      "now_cost": 4.6,
+      "now_cost": 4.5,
       "bought_price": 4.7,
-      "sell_price": 4.6,
+      "sell_price": 4.5,
       "status": "available",
       "news": "",
       "chance_of_playing_next_round": 100,
@@ -899,7 +899,7 @@
             "web_name": "Hume",
             "position": "DEF"
           },
-          "cost_delta": -0.5,
+          "cost_delta": -0.4,
           "projected_point_gain": 13.9,
           "net_projected_gain": 13.9,
           "quality_score": 49.1,
@@ -915,7 +915,7 @@
             "web_name": "Gudmundsson",
             "position": "DEF"
           },
-          "cost_delta": -0.1,
+          "cost_delta": 0.0,
           "projected_point_gain": 13.4,
           "net_projected_gain": 13.4,
           "quality_score": 47.5,
@@ -931,7 +931,7 @@
             "web_name": "Silva",
             "position": "DEF"
           },
-          "cost_delta": 0.7,
+          "cost_delta": 0.8,
           "projected_point_gain": 11.2,
           "net_projected_gain": 11.2,
           "quality_score": 56.8,
