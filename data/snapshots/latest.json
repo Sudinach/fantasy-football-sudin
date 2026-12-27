@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T12:16:03Z",
+  "generated_at": "2026-12-27T14:05:33Z",
   "gameweek": {
     "current": 17,
     "next_deadline": "2026-12-29T18:00:00Z",
@@ -10,7 +10,7 @@
     "entry_id": 677035,
     "team_name": "theRedFreakingDevils",
     "manager_name": "Sudin Acharya",
-    "overall_rank": 8266843,
+    "overall_rank": 8292275,
     "total_points": 786,
     "bank": 0.8,
     "team_value": 100.4,
@@ -656,15 +656,15 @@
       "status": "available",
       "news": "",
       "chance_of_playing_next_round": 100,
-      "total_points_season": 48,
+      "total_points_season": 49,
       "recent_gw_points": [
         0,
         0,
         0,
         1,
-        0
+        1
       ],
-      "trend": 4.49,
+      "trend": 2.43,
       "consistency": 0.17,
       "defcon_hit_rate": 0.0,
       "fixture_difficulty_next_3": [
@@ -687,7 +687,7 @@
           "difficulty": 2
         }
       ],
-      "quality_score": 47.3
+      "quality_score": 32.8
     },
     {
       "player_id": 346,
@@ -1011,6 +1011,66 @@
     {
       "id": "gw17-004",
       "player_out": {
+        "player_id": 165,
+        "web_name": "Jo\u00e3o Pedro",
+        "position": "FWD"
+      },
+      "hit_cost": 0,
+      "free_transfers_available_at_suggestion": 2,
+      "options": [
+        {
+          "player_in": {
+            "player_id": 166,
+            "web_name": "N.Jackson",
+            "position": "FWD"
+          },
+          "cost_delta": -0.6,
+          "projected_point_gain": 10.0,
+          "net_projected_gain": 10.0,
+          "quality_score": 46.0,
+          "rationale": [
+            "Jo\u00e3o Pedro's recent trend (2.4) trails N.Jackson's (6.3).",
+            "N.Jackson's next fixtures: difficulty 4, 3, 3.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 167,
+            "web_name": "Delap",
+            "position": "FWD"
+          },
+          "cost_delta": -2.3,
+          "projected_point_gain": 5.9,
+          "net_projected_gain": 5.9,
+          "quality_score": 45.5,
+          "rationale": [
+            "Jo\u00e3o Pedro's recent trend (2.4) trails Delap's (4.4).",
+            "Delap's next fixtures: difficulty 3, 2, 3.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 634,
+            "web_name": "Fernandez-Pardo",
+            "position": "FWD"
+          },
+          "cost_delta": -1.8,
+          "projected_point_gain": 4.4,
+          "net_projected_gain": 4.4,
+          "quality_score": 39.7,
+          "rationale": [
+            "Jo\u00e3o Pedro's recent trend (2.4) trails Fernandez-Pardo's (4.1).",
+            "Fernandez-Pardo's next fixtures: difficulty 2, 4, 3.",
+            "No hit required."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gw17-005",
+      "player_out": {
         "player_id": 87,
         "web_name": "Ajer",
         "position": "DEF"
@@ -1063,66 +1123,6 @@
           "rationale": [
             "Ajer's recent trend (2.5) trails Mukiele's (4.4).",
             "Mukiele's next fixtures: difficulty 3, 3, 4.",
-            "No hit required."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "gw17-005",
-      "player_out": {
-        "player_id": 453,
-        "web_name": "Barnes",
-        "position": "MID"
-      },
-      "hit_cost": 0,
-      "free_transfers_available_at_suggestion": 2,
-      "options": [
-        {
-          "player_in": {
-            "player_id": 647,
-            "web_name": "Osorio",
-            "position": "MID"
-          },
-          "cost_delta": -1.2,
-          "projected_point_gain": 6.2,
-          "net_projected_gain": 6.2,
-          "quality_score": 48.8,
-          "rationale": [
-            "Barnes's recent trend (4.1) trails Osorio's (6.5).",
-            "Osorio's next fixtures: difficulty 3, 4, 3.",
-            "No hit required."
-          ]
-        },
-        {
-          "player_in": {
-            "player_id": 53,
-            "web_name": "Manzambi",
-            "position": "MID"
-          },
-          "cost_delta": -0.3,
-          "projected_point_gain": 4.2,
-          "net_projected_gain": 4.2,
-          "quality_score": 48.3,
-          "rationale": [
-            "Barnes's recent trend (4.1) trails Manzambi's (5.7).",
-            "Manzambi's next fixtures: difficulty 4, 3, 3.",
-            "No hit required."
-          ]
-        },
-        {
-          "player_in": {
-            "player_id": 457,
-            "web_name": "J.Murphy",
-            "position": "MID"
-          },
-          "cost_delta": -0.7,
-          "projected_point_gain": 4.1,
-          "net_projected_gain": 4.1,
-          "quality_score": 48.5,
-          "rationale": [
-            "Barnes's recent trend (4.1) trails J.Murphy's (5.4).",
-            "J.Murphy's next fixtures: difficulty 2, 4, 3.",
             "No hit required."
           ]
         }
