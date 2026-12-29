@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T14:58:48Z",
+  "generated_at": "2026-12-29T14:07:17Z",
   "gameweek": {
     "current": 17,
     "next_deadline": "2026-12-29T18:00:00Z",
@@ -10,7 +10,7 @@
     "entry_id": 677035,
     "team_name": "theRedFreakingDevils",
     "manager_name": "Sudin Acharya",
-    "overall_rank": 8680621,
+    "overall_rank": 8680549,
     "total_points": 790,
     "bank": 0.8,
     "team_value": 100.4,
@@ -840,22 +840,6 @@
       "options": [
         {
           "player_in": {
-            "player_id": 331,
-            "web_name": "Gudmundsson",
-            "position": "DEF"
-          },
-          "cost_delta": -1.3,
-          "projected_point_gain": 11.5,
-          "net_projected_gain": 11.5,
-          "quality_score": 39.4,
-          "rationale": [
-            "Gu\u00e9hi's recent trend (1.0) trails Gudmundsson's (5.1).",
-            "Gudmundsson's next fixtures: difficulty 3, 3, 4.",
-            "No hit required."
-          ]
-        },
-        {
-          "player_in": {
             "player_id": 539,
             "web_name": "O'Nien",
             "position": "DEF"
@@ -883,6 +867,22 @@
           "rationale": [
             "Gu\u00e9hi's recent trend (1.0) trails Mukiele's (4.4).",
             "Mukiele's next fixtures: difficulty 3, 3, 4.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 36,
+            "web_name": "Maatsen",
+            "position": "DEF"
+          },
+          "cost_delta": -1.4,
+          "projected_point_gain": 8.6,
+          "net_projected_gain": 8.6,
+          "quality_score": 38.0,
+          "rationale": [
+            "Gu\u00e9hi's recent trend (1.0) trails Maatsen's (4.0).",
+            "Maatsen's next fixtures: difficulty 4, 3, 3.",
             "No hit required."
           ]
         }
@@ -1020,22 +1020,6 @@
       "options": [
         {
           "player_in": {
-            "player_id": 331,
-            "web_name": "Gudmundsson",
-            "position": "DEF"
-          },
-          "cost_delta": -0.1,
-          "projected_point_gain": 7.0,
-          "net_projected_gain": 7.0,
-          "quality_score": 39.4,
-          "rationale": [
-            "Ajer's recent trend (2.5) trails Gudmundsson's (5.1).",
-            "Gudmundsson's next fixtures: difficulty 3, 3, 4.",
-            "No hit required."
-          ]
-        },
-        {
-          "player_in": {
             "player_id": 539,
             "web_name": "O'Nien",
             "position": "DEF"
@@ -1065,64 +1049,80 @@
             "Mukiele's next fixtures: difficulty 3, 3, 4.",
             "No hit required."
           ]
+        },
+        {
+          "player_in": {
+            "player_id": 36,
+            "web_name": "Maatsen",
+            "position": "DEF"
+          },
+          "cost_delta": -0.2,
+          "projected_point_gain": 4.0,
+          "net_projected_gain": 4.0,
+          "quality_score": 38.0,
+          "rationale": [
+            "Ajer's recent trend (2.5) trails Maatsen's (4.0).",
+            "Maatsen's next fixtures: difficulty 4, 3, 3.",
+            "No hit required."
+          ]
         }
       ]
     },
     {
       "id": "gw17-005",
       "player_out": {
-        "player_id": 112,
-        "web_name": "Van Hecke",
-        "position": "DEF"
+        "player_id": 346,
+        "web_name": "Calvert-Lewin",
+        "position": "FWD"
       },
       "hit_cost": 0,
       "free_transfers_available_at_suggestion": 2,
       "options": [
         {
           "player_in": {
-            "player_id": 331,
-            "web_name": "Gudmundsson",
-            "position": "DEF"
+            "player_id": 166,
+            "web_name": "N.Jackson",
+            "position": "FWD"
           },
-          "cost_delta": -0.6,
-          "projected_point_gain": 5.8,
-          "net_projected_gain": 5.8,
-          "quality_score": 39.4,
+          "cost_delta": 0.5,
+          "projected_point_gain": 5.6,
+          "net_projected_gain": 5.6,
+          "quality_score": 42.4,
           "rationale": [
-            "Van Hecke's recent trend (3.2) trails Gudmundsson's (5.1).",
-            "Gudmundsson's next fixtures: difficulty 3, 3, 4.",
+            "Calvert-Lewin's recent trend (4.4) trails N.Jackson's (6.3).",
+            "N.Jackson's next fixtures: difficulty 4, 3, 3.",
             "No hit required."
           ]
         },
         {
           "player_in": {
-            "player_id": 539,
-            "web_name": "O'Nien",
-            "position": "DEF"
+            "player_id": 634,
+            "web_name": "Fernandez-Pardo",
+            "position": "FWD"
+          },
+          "cost_delta": -0.7,
+          "projected_point_gain": 0.0,
+          "net_projected_gain": 0.0,
+          "quality_score": 35.7,
+          "rationale": [
+            "Calvert-Lewin's recent trend (4.4) trails Fernandez-Pardo's (4.1).",
+            "Fernandez-Pardo's next fixtures: difficulty 2, 4, 3.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 167,
+            "web_name": "Delap",
+            "position": "FWD"
           },
           "cost_delta": -1.2,
-          "projected_point_gain": 5.2,
-          "net_projected_gain": 5.2,
-          "quality_score": 48.9,
+          "projected_point_gain": -2.0,
+          "net_projected_gain": -2.0,
+          "quality_score": 35.6,
           "rationale": [
-            "Van Hecke's recent trend (3.2) trails O'Nien's (4.9).",
-            "O'Nien's next fixtures: difficulty 3, 3, 4.",
-            "No hit required."
-          ]
-        },
-        {
-          "player_in": {
-            "player_id": 533,
-            "web_name": "Mukiele",
-            "position": "DEF"
-          },
-          "cost_delta": 0.2,
-          "projected_point_gain": 4.0,
-          "net_projected_gain": 4.0,
-          "quality_score": 49.1,
-          "rationale": [
-            "Van Hecke's recent trend (3.2) trails Mukiele's (4.4).",
-            "Mukiele's next fixtures: difficulty 3, 3, 4.",
+            "Calvert-Lewin's recent trend (4.4) trails Delap's (3.3).",
+            "Delap's next fixtures: difficulty 3, 2, 3.",
             "No hit required."
           ]
         }
