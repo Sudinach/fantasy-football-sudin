@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T15:27:58Z",
+  "generated_at": "2027-01-02T12:44:03Z",
   "gameweek": {
-    "current": 18,
-    "next_deadline": "2027-01-01T18:30:00Z",
-    "is_current_gw_finished": true
+    "current": 19,
+    "next_deadline": "2027-01-05T18:00:00Z",
+    "is_current_gw_finished": false
   },
   "manager": {
     "entry_id": 677035,
     "team_name": "theRedFreakingDevils",
     "manager_name": "Sudin Acharya",
-    "overall_rank": 8650241,
-    "total_points": 843,
+    "overall_rank": 8563695,
+    "total_points": 853,
     "bank": 0.8,
-    "team_value": 100.7,
-    "free_transfers_available": 3
+    "team_value": 101.1,
+    "free_transfers_available": 4
   },
   "squad": [
     {
@@ -34,22 +34,16 @@
       "chance_of_playing_next_round": 100,
       "total_points_season": 76,
       "recent_gw_points": [
-        3,
         2,
         2,
         2,
-        2
+        2,
+        0
       ],
       "trend": 1.34,
       "consistency": 0.67,
       "defcon_hit_rate": null,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Ipswich Town",
-          "is_home": true,
-          "difficulty": 2
-        },
         {
           "event": 20,
           "opponent": "Brentford",
@@ -61,9 +55,15 @@
           "opponent": "Hull City",
           "is_home": false,
           "difficulty": 3
+        },
+        {
+          "event": 22,
+          "opponent": "Newcastle",
+          "is_home": true,
+          "difficulty": 3
         }
       ],
-      "quality_score": 52.9
+      "quality_score": 46.1
     },
     {
       "player_id": 115,
@@ -80,24 +80,18 @@
       "status": "available",
       "news": "",
       "chance_of_playing_next_round": null,
-      "total_points_season": 117,
+      "total_points_season": 124,
       "recent_gw_points": [
-        6,
         2,
         14,
         10,
-        2
+        2,
+        7
       ],
-      "trend": 4.79,
-      "consistency": 0.19,
+      "trend": 5.44,
+      "consistency": 0.2,
       "defcon_hit_rate": 0.0,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Man Utd",
-          "is_home": true,
-          "difficulty": 2
-        },
         {
           "event": 20,
           "opponent": "Bournemouth",
@@ -109,9 +103,15 @@
           "opponent": "Brentford",
           "is_home": false,
           "difficulty": 4
+        },
+        {
+          "event": 22,
+          "opponent": "Man City",
+          "is_home": true,
+          "difficulty": 4
         }
       ],
-      "quality_score": 50.2
+      "quality_score": 42.4
     },
     {
       "player_id": 112,
@@ -130,22 +130,16 @@
       "chance_of_playing_next_round": 100,
       "total_points_season": 86,
       "recent_gw_points": [
-        2,
         0,
         3,
         9,
-        2
+        2,
+        0
       ],
       "trend": 2.75,
       "consistency": 0.26,
       "defcon_hit_rate": 0.35,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Man City",
-          "is_home": false,
-          "difficulty": 5
-        },
         {
           "event": 20,
           "opponent": "Fulham",
@@ -157,9 +151,15 @@
           "opponent": "Leeds",
           "is_home": true,
           "difficulty": 3
+        },
+        {
+          "event": 22,
+          "opponent": "Crystal Palace",
+          "is_home": false,
+          "difficulty": 2
         }
       ],
-      "quality_score": 40.1
+      "quality_score": 48.1
     },
     {
       "player_id": 534,
@@ -178,22 +178,16 @@
       "chance_of_playing_next_round": null,
       "total_points_season": 68,
       "recent_gw_points": [
-        14,
         4,
         8,
         5,
-        1
+        1,
+        0
       ],
       "trend": 3.01,
       "consistency": 0.2,
       "defcon_hit_rate": 0.06,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Hull City",
-          "is_home": true,
-          "difficulty": 3
-        },
         {
           "event": 20,
           "opponent": "Liverpool",
@@ -205,9 +199,15 @@
           "opponent": "Chelsea",
           "is_home": false,
           "difficulty": 4
+        },
+        {
+          "event": 22,
+          "opponent": "Coventry City",
+          "is_home": true,
+          "difficulty": 2
         }
       ],
-      "quality_score": 31.0
+      "quality_score": 31.5
     },
     {
       "player_id": 87,
@@ -226,22 +226,16 @@
       "chance_of_playing_next_round": 100,
       "total_points_season": 77,
       "recent_gw_points": [
-        2,
         0,
         2,
         7,
-        2
+        2,
+        0
       ],
       "trend": 1.85,
       "consistency": 0.2,
       "defcon_hit_rate": 0.41,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Crystal Palace",
-          "is_home": true,
-          "difficulty": 2
-        },
         {
           "event": 20,
           "opponent": "Arsenal",
@@ -253,9 +247,15 @@
           "opponent": "Brighton",
           "is_home": true,
           "difficulty": 4
+        },
+        {
+          "event": 22,
+          "opponent": "Everton",
+          "is_home": false,
+          "difficulty": 3
         }
       ],
-      "quality_score": 28.9
+      "quality_score": 20.7
     },
     {
       "player_id": 236,
@@ -266,30 +266,24 @@
       "squad_role": "starting",
       "is_captain": false,
       "is_vice_captain": false,
-      "now_cost": 6.6,
+      "now_cost": 6.5,
       "bought_price": 6.6,
-      "sell_price": 6.6,
+      "sell_price": 6.5,
       "status": "available",
       "news": "",
       "chance_of_playing_next_round": null,
-      "total_points_season": 78,
+      "total_points_season": 80,
       "recent_gw_points": [
-        10,
         2,
         2,
         2,
-        3
+        3,
+        2
       ],
-      "trend": 1.35,
+      "trend": 1.57,
       "consistency": 0.26,
       "defcon_hit_rate": 0.0,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Leeds",
-          "is_home": false,
-          "difficulty": 4
-        },
         {
           "event": 20,
           "opponent": "Aston Villa",
@@ -301,9 +295,15 @@
           "opponent": "Coventry City",
           "is_home": false,
           "difficulty": 2
+        },
+        {
+          "event": 22,
+          "opponent": "Brentford",
+          "is_home": true,
+          "difficulty": 3
         }
       ],
-      "quality_score": 32.8
+      "quality_score": 33.0
     },
     {
       "player_id": 124,
@@ -320,24 +320,18 @@
       "status": "available",
       "news": "",
       "chance_of_playing_next_round": null,
-      "total_points_season": 108,
+      "total_points_season": 109,
       "recent_gw_points": [
-        3,
         10,
         8,
         3,
-        5
+        5,
+        1
       ],
-      "trend": 4.53,
-      "consistency": 0.28,
-      "defcon_hit_rate": 0.06,
+      "trend": 2.6,
+      "consistency": 0.26,
+      "defcon_hit_rate": 0.05,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Man Utd",
-          "is_home": true,
-          "difficulty": 2
-        },
         {
           "event": 20,
           "opponent": "Bournemouth",
@@ -349,9 +343,15 @@
           "opponent": "Brentford",
           "is_home": false,
           "difficulty": 4
+        },
+        {
+          "event": 22,
+          "opponent": "Man City",
+          "is_home": true,
+          "difficulty": 4
         }
       ],
-      "quality_score": 52.8
+      "quality_score": 27.5
     },
     {
       "player_id": 366,
@@ -362,30 +362,24 @@
       "squad_role": "starting",
       "is_captain": false,
       "is_vice_captain": false,
-      "now_cost": 8.1,
+      "now_cost": 8.2,
       "bought_price": 7.6,
-      "sell_price": 7.8,
+      "sell_price": 7.9,
       "status": "available",
       "news": "",
       "chance_of_playing_next_round": 100,
       "total_points_season": 105,
       "recent_gw_points": [
-        2,
         3,
         6,
         1,
-        16
+        16,
+        0
       ],
       "trend": 5.35,
       "consistency": 0.16,
       "defcon_hit_rate": 0.0,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Coventry City",
-          "is_home": true,
-          "difficulty": 2
-        },
         {
           "event": 20,
           "opponent": "Sunderland",
@@ -397,9 +391,15 @@
           "opponent": "Crystal Palace",
           "is_home": true,
           "difficulty": 2
+        },
+        {
+          "event": 22,
+          "opponent": "Man Utd",
+          "is_home": false,
+          "difficulty": 3
         }
       ],
-      "quality_score": 61.9
+      "quality_score": 51.5
     },
     {
       "player_id": 52,
@@ -418,22 +418,16 @@
       "chance_of_playing_next_round": 100,
       "total_points_season": 74,
       "recent_gw_points": [
-        6,
         13,
         15,
         0,
-        1
+        1,
+        0
       ],
       "trend": 6.63,
       "consistency": 0.15,
       "defcon_hit_rate": 0.0,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Bournemouth",
-          "is_home": false,
-          "difficulty": 3
-        },
         {
           "event": 20,
           "opponent": "Everton",
@@ -445,9 +439,15 @@
           "opponent": "Man Utd",
           "is_home": true,
           "difficulty": 2
+        },
+        {
+          "event": 22,
+          "opponent": "Fulham",
+          "is_home": false,
+          "difficulty": 2
         }
       ],
-      "quality_score": 61.5
+      "quality_score": 60.6
     },
     {
       "player_id": 453,
@@ -466,22 +466,16 @@
       "chance_of_playing_next_round": null,
       "total_points_season": 115,
       "recent_gw_points": [
-        2,
         3,
         18,
         2,
-        15
+        15,
+        0
       ],
       "trend": 6.8,
       "consistency": 0.14,
       "defcon_hit_rate": 0.0,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Chelsea",
-          "is_home": false,
-          "difficulty": 4
-        },
         {
           "event": 20,
           "opponent": "Man Utd",
@@ -493,9 +487,15 @@
           "opponent": "Fulham",
           "is_home": true,
           "difficulty": 2
+        },
+        {
+          "event": 22,
+          "opponent": "Arsenal",
+          "is_home": false,
+          "difficulty": 5
         }
       ],
-      "quality_score": 60.3
+      "quality_score": 52.5
     },
     {
       "player_id": 411,
@@ -515,21 +515,15 @@
       "total_points_season": 128,
       "recent_gw_points": [
         6,
-        6,
         13,
         12,
-        2
+        2,
+        0
       ],
       "trend": 5.27,
       "consistency": 0.21,
       "defcon_hit_rate": 0.0,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Spurs",
-          "is_home": true,
-          "difficulty": 3
-        },
         {
           "event": 20,
           "opponent": "Leeds",
@@ -541,9 +535,15 @@
           "opponent": "Nott'm Forest",
           "is_home": true,
           "difficulty": 2
+        },
+        {
+          "event": 22,
+          "opponent": "Brighton",
+          "is_home": false,
+          "difficulty": 4
         }
       ],
-      "quality_score": 53.8
+      "quality_score": 45.7
     },
     {
       "player_id": 109,
@@ -560,24 +560,18 @@
       "status": "available",
       "news": "",
       "chance_of_playing_next_round": null,
-      "total_points_season": 99,
+      "total_points_season": 100,
       "recent_gw_points": [
-        9,
         2,
         8,
         7,
-        2
+        2,
+        1
       ],
-      "trend": 3.02,
-      "consistency": 0.23,
+      "trend": 2.36,
+      "consistency": 0.22,
       "defcon_hit_rate": null,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Man Utd",
-          "is_home": true,
-          "difficulty": 2
-        },
         {
           "event": 20,
           "opponent": "Bournemouth",
@@ -589,9 +583,15 @@
           "opponent": "Brentford",
           "is_home": false,
           "difficulty": 4
+        },
+        {
+          "event": 22,
+          "opponent": "Man City",
+          "is_home": true,
+          "difficulty": 4
         }
       ],
-      "quality_score": 41.4
+      "quality_score": 23.7
     },
     {
       "player_id": 388,
@@ -610,22 +610,16 @@
       "chance_of_playing_next_round": 100,
       "total_points_season": 67,
       "recent_gw_points": [
-        2,
         1,
         2,
         2,
-        10
+        10,
+        0
       ],
       "trend": 2.88,
       "consistency": 0.23,
       "defcon_hit_rate": 0.18,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Spurs",
-          "is_home": true,
-          "difficulty": 3
-        },
         {
           "event": 20,
           "opponent": "Leeds",
@@ -637,9 +631,15 @@
           "opponent": "Nott'm Forest",
           "is_home": true,
           "difficulty": 2
+        },
+        {
+          "event": 22,
+          "opponent": "Brighton",
+          "is_home": false,
+          "difficulty": 4
         }
       ],
-      "quality_score": 43.2
+      "quality_score": 34.0
     },
     {
       "player_id": 165,
@@ -650,7 +650,7 @@
       "squad_role": "bench",
       "is_captain": false,
       "is_vice_captain": false,
-      "now_cost": 7.8,
+      "now_cost": 7.9,
       "bought_price": 7.8,
       "sell_price": 7.8,
       "status": "available",
@@ -659,21 +659,15 @@
       "total_points_season": 70,
       "recent_gw_points": [
         0,
-        0,
         1,
         17,
-        5
+        5,
+        0
       ],
       "trend": 4.73,
       "consistency": 0.15,
       "defcon_hit_rate": 0.0,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Newcastle",
-          "is_home": true,
-          "difficulty": 3
-        },
         {
           "event": 20,
           "opponent": "Crystal Palace",
@@ -685,9 +679,15 @@
           "opponent": "Sunderland",
           "is_home": true,
           "difficulty": 2
+        },
+        {
+          "event": 22,
+          "opponent": "Leeds",
+          "is_home": false,
+          "difficulty": 4
         }
       ],
-      "quality_score": 54.1
+      "quality_score": 43.8
     },
     {
       "player_id": 346,
@@ -704,24 +704,18 @@
       "status": "available",
       "news": "",
       "chance_of_playing_next_round": 100,
-      "total_points_season": 91,
+      "total_points_season": 103,
       "recent_gw_points": [
-        13,
         2,
         11,
         2,
-        6
+        6,
+        12
       ],
-      "trend": 3.76,
-      "consistency": 0.2,
+      "trend": 5.71,
+      "consistency": 0.19,
       "defcon_hit_rate": 0.0,
       "fixture_difficulty_next_3": [
-        {
-          "event": 19,
-          "opponent": "Everton",
-          "is_home": true,
-          "difficulty": 3
-        },
         {
           "event": 20,
           "opponent": "Man City",
@@ -733,9 +727,15 @@
           "opponent": "Spurs",
           "is_home": false,
           "difficulty": 3
+        },
+        {
+          "event": 22,
+          "opponent": "Chelsea",
+          "is_home": true,
+          "difficulty": 3
         }
       ],
-      "quality_score": 39.6
+      "quality_score": 48.2
     }
   ],
   "points_trend": {
@@ -829,49 +829,54 @@
         "event": 18,
         "points": 53,
         "overall_rank": 8650322
+      },
+      {
+        "event": 19,
+        "points": 2,
+        "overall_rank": 8658452
       }
     ]
   },
   "suggestions": [
     {
-      "id": "gw18-001",
+      "id": "gw19-001",
       "player_out": {
         "player_id": 236,
         "web_name": "Dewsbury-Hall",
         "position": "MID"
       },
       "hit_cost": 0,
-      "free_transfers_available_at_suggestion": 3,
+      "free_transfers_available_at_suggestion": 4,
       "options": [
-        {
-          "player_in": {
-            "player_id": 429,
-            "web_name": "Rashford",
-            "position": "MID"
-          },
-          "cost_delta": 0.3,
-          "projected_point_gain": 14.8,
-          "net_projected_gain": 14.8,
-          "quality_score": 52.8,
-          "rationale": [
-            "Dewsbury-Hall's recent trend (1.4) trails Rashford's (6.6).",
-            "Rashford's next fixtures: difficulty 4, 3, 3.",
-            "No hit required."
-          ]
-        },
         {
           "player_in": {
             "player_id": 53,
             "web_name": "Manzambi",
             "position": "MID"
           },
-          "cost_delta": -0.2,
+          "cost_delta": -0.1,
           "projected_point_gain": 13.5,
           "net_projected_gain": 13.5,
-          "quality_score": 60.4,
+          "quality_score": 60.0,
           "rationale": [
-            "Dewsbury-Hall's recent trend (1.4) trails Manzambi's (5.6).",
-            "Manzambi's next fixtures: difficulty 3, 3, 2.",
+            "Dewsbury-Hall's recent trend (1.6) trails Manzambi's (5.6).",
+            "Manzambi's next fixtures: difficulty 3, 2, 2.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 339,
+            "web_name": "Longstaff",
+            "position": "MID"
+          },
+          "cost_delta": -1.7,
+          "projected_point_gain": 11.6,
+          "net_projected_gain": 11.6,
+          "quality_score": 46.0,
+          "rationale": [
+            "Dewsbury-Hall's recent trend (1.6) trails Longstaff's (5.8).",
+            "Longstaff's next fixtures: difficulty 4, 3, 3.",
             "No hit required."
           ]
         },
@@ -881,44 +886,88 @@
             "web_name": "Szoboszlai",
             "position": "MID"
           },
-          "cost_delta": 0.3,
-          "projected_point_gain": 13.0,
-          "net_projected_gain": 13.0,
-          "quality_score": 66.0,
+          "cost_delta": 0.4,
+          "projected_point_gain": 11.4,
+          "net_projected_gain": 11.4,
+          "quality_score": 55.8,
           "rationale": [
-            "Dewsbury-Hall's recent trend (1.4) trails Szoboszlai's (5.2).",
-            "Szoboszlai's next fixtures: difficulty 2, 3, 2.",
+            "Dewsbury-Hall's recent trend (1.6) trails Szoboszlai's (5.2).",
+            "Szoboszlai's next fixtures: difficulty 3, 2, 3.",
             "No hit required."
           ]
         }
       ]
     },
     {
-      "id": "gw18-002",
+      "id": "gw19-002",
+      "player_out": {
+        "player_id": 124,
+        "web_name": "Gro\u00df",
+        "position": "MID"
+      },
+      "hit_cost": 0,
+      "free_transfers_available_at_suggestion": 4,
+      "options": [
+        {
+          "player_in": {
+            "player_id": 53,
+            "web_name": "Manzambi",
+            "position": "MID"
+          },
+          "cost_delta": 0.3,
+          "projected_point_gain": 11.4,
+          "net_projected_gain": 11.4,
+          "quality_score": 60.0,
+          "rationale": [
+            "Gro\u00df's recent trend (2.6) trails Manzambi's (5.6).",
+            "Manzambi's next fixtures: difficulty 3, 2, 2.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 339,
+            "web_name": "Longstaff",
+            "position": "MID"
+          },
+          "cost_delta": -1.3,
+          "projected_point_gain": 9.5,
+          "net_projected_gain": 9.5,
+          "quality_score": 46.0,
+          "rationale": [
+            "Gro\u00df's recent trend (2.6) trails Longstaff's (5.8).",
+            "Longstaff's next fixtures: difficulty 4, 3, 3.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 368,
+            "web_name": "Szoboszlai",
+            "position": "MID"
+          },
+          "cost_delta": 0.8,
+          "projected_point_gain": 9.3,
+          "net_projected_gain": 9.3,
+          "quality_score": 55.8,
+          "rationale": [
+            "Gro\u00df's recent trend (2.6) trails Szoboszlai's (5.2).",
+            "Szoboszlai's next fixtures: difficulty 3, 2, 3.",
+            "No hit required."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gw19-003",
       "player_out": {
         "player_id": 87,
         "web_name": "Ajer",
         "position": "DEF"
       },
       "hit_cost": 0,
-      "free_transfers_available_at_suggestion": 3,
+      "free_transfers_available_at_suggestion": 4,
       "options": [
-        {
-          "player_in": {
-            "player_id": 598,
-            "web_name": "Elvedi",
-            "position": "DEF"
-          },
-          "cost_delta": 0.0,
-          "projected_point_gain": 9.9,
-          "net_projected_gain": 9.9,
-          "quality_score": 55.3,
-          "rationale": [
-            "Ajer's recent trend (1.8) trails Elvedi's (5.2).",
-            "Elvedi's next fixtures: difficulty 3, 4, 3.",
-            "No hit required."
-          ]
-        },
         {
           "player_in": {
             "player_id": 144,
@@ -926,42 +975,58 @@
             "position": "DEF"
           },
           "cost_delta": 0.1,
-          "projected_point_gain": 9.9,
-          "net_projected_gain": 9.9,
-          "quality_score": 56.8,
+          "projected_point_gain": 9.5,
+          "net_projected_gain": 9.5,
+          "quality_score": 46.9,
           "rationale": [
             "Ajer's recent trend (1.8) trails Gusto's (4.5).",
-            "Gusto's next fixtures: difficulty 3, 2, 2.",
+            "Gusto's next fixtures: difficulty 2, 2, 4.",
             "No hit required."
           ]
         },
         {
           "player_in": {
-            "player_id": 332,
-            "web_name": "Justin",
+            "player_id": 36,
+            "web_name": "Maatsen",
             "position": "DEF"
           },
-          "cost_delta": 0.0,
+          "cost_delta": -0.2,
           "projected_point_gain": 8.7,
           "net_projected_gain": 8.7,
-          "quality_score": 48.9,
+          "quality_score": 53.8,
           "rationale": [
-            "Ajer's recent trend (1.8) trails Justin's (4.8).",
-            "Justin's next fixtures: difficulty 3, 4, 3.",
+            "Ajer's recent trend (1.8) trails Maatsen's (4.1).",
+            "Maatsen's next fixtures: difficulty 3, 2, 2.",
+            "No hit required."
+          ]
+        },
+        {
+          "player_in": {
+            "player_id": 566,
+            "web_name": "Silva",
+            "position": "DEF"
+          },
+          "cost_delta": 0.7,
+          "projected_point_gain": 8.4,
+          "net_projected_gain": 8.4,
+          "quality_score": 54.6,
+          "rationale": [
+            "Ajer's recent trend (1.8) trails Silva's (4.4).",
+            "Silva's next fixtures: difficulty 4, 2, 3.",
             "No hit required."
           ]
         }
       ]
     },
     {
-      "id": "gw18-003",
+      "id": "gw19-004",
       "player_out": {
         "player_id": 1,
         "web_name": "Raya",
         "position": "GK"
       },
       "hit_cost": 0,
-      "free_transfers_available_at_suggestion": 3,
+      "free_transfers_available_at_suggestion": 4,
       "options": [
         {
           "player_in": {
@@ -970,148 +1035,72 @@
             "position": "GK"
           },
           "cost_delta": -1.0,
-          "projected_point_gain": 8.3,
-          "net_projected_gain": 8.3,
-          "quality_score": 53.6,
+          "projected_point_gain": 9.1,
+          "net_projected_gain": 9.1,
+          "quality_score": 52.3,
           "rationale": [
             "Raya's recent trend (1.3) trails Suzuki's (4.0).",
-            "Suzuki's next fixtures: difficulty 3, 3, 2.",
+            "Suzuki's next fixtures: difficulty 3, 2, 2.",
             "No hit required."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "gw19-005",
+      "player_out": {
+        "player_id": 109,
+        "web_name": "Verbruggen",
+        "position": "GK"
+      },
+      "hit_cost": 0,
+      "free_transfers_available_at_suggestion": 4,
+      "options": [
         {
           "player_in": {
-            "player_id": 350,
-            "web_name": "A.Becker",
+            "player_id": 597,
+            "web_name": "Suzuki",
             "position": "GK"
           },
-          "cost_delta": -0.6,
-          "projected_point_gain": 4.2,
-          "net_projected_gain": 4.2,
-          "quality_score": 53.8,
-          "rationale": [
-            "Raya's recent trend (1.3) trails A.Becker's (2.6).",
-            "A.Becker's next fixtures: difficulty 2, 3, 2.",
-            "No hit required."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "gw18-004",
-      "player_out": {
-        "player_id": 112,
-        "web_name": "Van Hecke",
-        "position": "DEF"
-      },
-      "hit_cost": 0,
-      "free_transfers_available_at_suggestion": 3,
-      "options": [
-        {
-          "player_in": {
-            "player_id": 598,
-            "web_name": "Elvedi",
-            "position": "DEF"
-          },
-          "cost_delta": -0.5,
-          "projected_point_gain": 7.1,
-          "net_projected_gain": 7.1,
-          "quality_score": 55.3,
-          "rationale": [
-            "Van Hecke's recent trend (2.8) trails Elvedi's (5.2).",
-            "Elvedi's next fixtures: difficulty 3, 4, 3.",
-            "No hit required."
-          ]
-        },
-        {
-          "player_in": {
-            "player_id": 144,
-            "web_name": "Gusto",
-            "position": "DEF"
-          },
-          "cost_delta": -0.4,
-          "projected_point_gain": 7.0,
-          "net_projected_gain": 7.0,
-          "quality_score": 56.8,
-          "rationale": [
-            "Van Hecke's recent trend (2.8) trails Gusto's (4.5).",
-            "Gusto's next fixtures: difficulty 3, 2, 2.",
-            "No hit required."
-          ]
-        },
-        {
-          "player_in": {
-            "player_id": 332,
-            "web_name": "Justin",
-            "position": "DEF"
-          },
-          "cost_delta": -0.5,
-          "projected_point_gain": 5.8,
-          "net_projected_gain": 5.8,
-          "quality_score": 48.9,
-          "rationale": [
-            "Van Hecke's recent trend (2.8) trails Justin's (4.8).",
-            "Justin's next fixtures: difficulty 3, 4, 3.",
-            "No hit required."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "gw18-005",
-      "player_out": {
-        "player_id": 534,
-        "web_name": "Hume",
-        "position": "DEF"
-      },
-      "hit_cost": 0,
-      "free_transfers_available_at_suggestion": 3,
-      "options": [
-        {
-          "player_in": {
-            "player_id": 598,
-            "web_name": "Elvedi",
-            "position": "DEF"
-          },
-          "cost_delta": 0.5,
+          "cost_delta": 0.3,
           "projected_point_gain": 6.8,
           "net_projected_gain": 6.8,
-          "quality_score": 55.3,
+          "quality_score": 52.3,
           "rationale": [
-            "Hume's recent trend (3.0) trails Elvedi's (5.2).",
-            "Elvedi's next fixtures: difficulty 3, 4, 3.",
+            "Verbruggen's recent trend (2.4) trails Suzuki's (4.0).",
+            "Suzuki's next fixtures: difficulty 3, 2, 2.",
             "No hit required."
           ]
         },
         {
           "player_in": {
-            "player_id": 144,
-            "web_name": "Gusto",
-            "position": "DEF"
+            "player_id": 496,
+            "web_name": "Kinsky",
+            "position": "GK"
           },
-          "cost_delta": 0.6,
-          "projected_point_gain": 6.8,
-          "net_projected_gain": 6.8,
-          "quality_score": 56.8,
+          "cost_delta": -0.3,
+          "projected_point_gain": 3.2,
+          "net_projected_gain": 3.2,
+          "quality_score": 44.6,
           "rationale": [
-            "Hume's recent trend (3.0) trails Gusto's (4.5).",
-            "Gusto's next fixtures: difficulty 3, 2, 2.",
+            "Verbruggen's recent trend (2.4) trails Kinsky's (2.9).",
+            "Kinsky's next fixtures: difficulty 2, 3, 2.",
             "No hit required."
           ]
         },
         {
           "player_in": {
-            "player_id": 332,
-            "web_name": "Justin",
-            "position": "DEF"
+            "player_id": 529,
+            "web_name": "Roefs",
+            "position": "GK"
           },
-          "cost_delta": 0.5,
-          "projected_point_gain": 5.5,
-          "net_projected_gain": 5.5,
-          "quality_score": 48.9,
+          "cost_delta": 0.0,
+          "projected_point_gain": 2.5,
+          "net_projected_gain": 2.5,
+          "quality_score": 32.0,
           "rationale": [
-            "Hume's recent trend (3.0) trails Justin's (4.8).",
-            "Justin's next fixtures: difficulty 3, 4, 3.",
+            "Verbruggen's recent trend (2.4) trails Roefs's (3.1).",
+            "Roefs's next fixtures: difficulty 4, 4, 2.",
             "No hit required."
           ]
         }
@@ -1150,6 +1139,6 @@
       "defcon_hit_rate": 0.1,
       "minutes_reliability": 0.05
     },
-    "source_data_as_of_event": 18
+    "source_data_as_of_event": 19
   }
 }
