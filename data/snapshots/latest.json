@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T12:44:03Z",
+  "generated_at": "2027-01-02T14:09:36Z",
   "gameweek": {
     "current": 19,
     "next_deadline": "2027-01-05T18:00:00Z",
@@ -10,8 +10,8 @@
     "entry_id": 677035,
     "team_name": "theRedFreakingDevils",
     "manager_name": "Sudin Acharya",
-    "overall_rank": 8563695,
-    "total_points": 853,
+    "overall_rank": 8592000,
+    "total_points": 854,
     "bank": 0.8,
     "team_value": 101.1,
     "free_transfers_available": 4
@@ -111,7 +111,7 @@
           "difficulty": 4
         }
       ],
-      "quality_score": 42.4
+      "quality_score": 43.0
     },
     {
       "player_id": 112,
@@ -320,15 +320,15 @@
       "status": "available",
       "news": "",
       "chance_of_playing_next_round": null,
-      "total_points_season": 109,
+      "total_points_season": 110,
       "recent_gw_points": [
         10,
         8,
         3,
         5,
-        1
+        2
       ],
-      "trend": 2.6,
+      "trend": 2.83,
       "consistency": 0.26,
       "defcon_hit_rate": 0.05,
       "fixture_difficulty_next_3": [
@@ -351,7 +351,7 @@
           "difficulty": 4
         }
       ],
-      "quality_score": 27.5
+      "quality_score": 30.1
     },
     {
       "player_id": 366,
@@ -560,16 +560,16 @@
       "status": "available",
       "news": "",
       "chance_of_playing_next_round": null,
-      "total_points_season": 100,
+      "total_points_season": 101,
       "recent_gw_points": [
         2,
         8,
         7,
         2,
-        1
+        2
       ],
-      "trend": 2.36,
-      "consistency": 0.22,
+      "trend": 2.6,
+      "consistency": 0.23,
       "defcon_hit_rate": null,
       "fixture_difficulty_next_3": [
         {
@@ -591,7 +591,7 @@
           "difficulty": 4
         }
       ],
-      "quality_score": 23.7
+      "quality_score": 26.1
     },
     {
       "player_id": 388,
@@ -915,11 +915,11 @@
             "position": "MID"
           },
           "cost_delta": 0.3,
-          "projected_point_gain": 11.4,
-          "net_projected_gain": 11.4,
+          "projected_point_gain": 10.8,
+          "net_projected_gain": 10.8,
           "quality_score": 60.0,
           "rationale": [
-            "Gro\u00df's recent trend (2.6) trails Manzambi's (5.6).",
+            "Gro\u00df's recent trend (2.8) trails Manzambi's (5.6).",
             "Manzambi's next fixtures: difficulty 3, 2, 2.",
             "No hit required."
           ]
@@ -931,11 +931,11 @@
             "position": "MID"
           },
           "cost_delta": -1.3,
-          "projected_point_gain": 9.5,
-          "net_projected_gain": 9.5,
+          "projected_point_gain": 8.9,
+          "net_projected_gain": 8.9,
           "quality_score": 46.0,
           "rationale": [
-            "Gro\u00df's recent trend (2.6) trails Longstaff's (5.8).",
+            "Gro\u00df's recent trend (2.8) trails Longstaff's (5.8).",
             "Longstaff's next fixtures: difficulty 4, 3, 3.",
             "No hit required."
           ]
@@ -947,11 +947,11 @@
             "position": "MID"
           },
           "cost_delta": 0.8,
-          "projected_point_gain": 9.3,
-          "net_projected_gain": 9.3,
+          "projected_point_gain": 8.7,
+          "net_projected_gain": 8.7,
           "quality_score": 55.8,
           "rationale": [
-            "Gro\u00df's recent trend (2.6) trails Szoboszlai's (5.2).",
+            "Gro\u00df's recent trend (2.8) trails Szoboszlai's (5.2).",
             "Szoboszlai's next fixtures: difficulty 3, 2, 3.",
             "No hit required."
           ]
@@ -1063,11 +1063,11 @@
             "position": "GK"
           },
           "cost_delta": 0.3,
-          "projected_point_gain": 6.8,
-          "net_projected_gain": 6.8,
+          "projected_point_gain": 6.1,
+          "net_projected_gain": 6.1,
           "quality_score": 52.3,
           "rationale": [
-            "Verbruggen's recent trend (2.4) trails Suzuki's (4.0).",
+            "Verbruggen's recent trend (2.6) trails Suzuki's (4.0).",
             "Suzuki's next fixtures: difficulty 3, 2, 2.",
             "No hit required."
           ]
@@ -1079,11 +1079,11 @@
             "position": "GK"
           },
           "cost_delta": -0.3,
-          "projected_point_gain": 3.2,
-          "net_projected_gain": 3.2,
+          "projected_point_gain": 2.6,
+          "net_projected_gain": 2.6,
           "quality_score": 44.6,
           "rationale": [
-            "Verbruggen's recent trend (2.4) trails Kinsky's (2.9).",
+            "Verbruggen's recent trend (2.6) trails Kinsky's (2.9).",
             "Kinsky's next fixtures: difficulty 2, 3, 2.",
             "No hit required."
           ]
@@ -1095,11 +1095,11 @@
             "position": "GK"
           },
           "cost_delta": 0.0,
-          "projected_point_gain": 2.5,
-          "net_projected_gain": 2.5,
+          "projected_point_gain": 1.9,
+          "net_projected_gain": 1.9,
           "quality_score": 32.0,
           "rationale": [
-            "Verbruggen's recent trend (2.4) trails Roefs's (3.1).",
+            "Verbruggen's recent trend (2.6) trails Roefs's (3.1).",
             "Roefs's next fixtures: difficulty 4, 4, 2.",
             "No hit required."
           ]
